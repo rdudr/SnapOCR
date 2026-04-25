@@ -2,6 +2,8 @@
   <img src="logo.png" alt="SnapOCR Logo" width="200" height="200"/>
   <h1>SnapOCR</h1>
   <p><b>A blazing-fast, background OCR snippet tool inspired by PowerToys Text Extractor.</b></p>
+  
+  [![Download SnapOCR](https://img.shields.io/badge/Download-SnapOCR_Setup.exe-blue?style=for-the-badge&logo=windows)](https://github.com/rdudr/SnapOCR/raw/master/dist/SnapOCR-Setup.exe)
 </div>
 
 ---
@@ -19,7 +21,7 @@ SnapOCR is a highly-optimized, lightweight Windows utility that runs silently in
 
 ## 🚀 Installation (Compiled Executable)
 
-1. Download the latest `SnapOCR-Setup.exe` from the releases page.
+1. **[Download SnapOCR-Setup.exe](https://github.com/rdudr/SnapOCR/raw/master/dist/SnapOCR-Setup.exe)** directly from this repository.
 2. Run the installer and configure your preferred shortcut key during setup.
 3. The app will automatically run in the background. Press your hotkey to start capturing!
 
