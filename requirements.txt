@@ -1,0 +1,6 @@
+keyboard
+mss
+Pillow
+pytesseract
+pyperclip
+pyinstaller
